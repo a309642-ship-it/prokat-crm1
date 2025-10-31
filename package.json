@@ -1,0 +1,30 @@
+{
+  "name": "prokat-crm",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Профессиональная CRM для аренды строительного инструмента — Прокат CRM",
+  "author": "Твоя команда",
+  "homepage": "https://ТВОЙ_GITHUB_ЛОГИН.github.io/prokat-crm",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
+  },
+  "dependencies": {
+    "framer-motion": "^11.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.23.0",
+    "recharts": "^2.10.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.0",
+    "autoprefixer": "^10.4.19",
+    "gh-pages": "^6.0.0",
+    "postcss": "^8.4.38",
+    "tailwindcss": "^3.4.13",
+    "vite": "^5.2.0"
+  }
+}
